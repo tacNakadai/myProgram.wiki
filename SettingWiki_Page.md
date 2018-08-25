@@ -20,3 +20,4 @@ Markdown編集用にインストールしたPackageは以下の通り。
 
 参考にしたページ
 - https://qiita.com/alt-core/items/491357aadcd856c7ea5a
+- https://guides.github.com/features/mastering-markdown/
