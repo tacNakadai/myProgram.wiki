@@ -19,7 +19,7 @@ Markdown編集用にインストールしたPackageは以下の通り。
 
 
 - [Mermaid Live Editor](https://mermaidjs.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcbkFbQ2hyaXN0bWFzXSAtLT58R2V0IG1vbmV5fCBCKEdvIHNob3BwaW5nKVxuQiAtLT4gQ3tMZXQgbWUgdGhpbmt9XG5DIC0tPnxPbmV8IERbTGFwdG9wXVxuQyAtLT58VHdvfCBFW2lQaG9uZV1cbkMgLS0-fFRocmVlfCBGW2ZhOmZhLWNhciBDYXJdXG4iLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9fQ)
-![Mermaid_flowChart](s://github.com/tacNakadai/myProgram/wiki/images/2018/08/Screen Shot 2018-08-26 at 08.33.16.png)
+![Mermaid_flowChart](https://github.com/tacNakadai/myProgram/wiki/images/2018/08/Screen Shot 2018-08-26 at 08.33.16.png)
 
 - How to take a screenshot on Mac
 https://support.apple.com/en-sg/HT201361
